@@ -1,0 +1,21 @@
+{
+  "name": "100bcards-automation-engineering",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial 100bcards automation with countdown scheduling, protected name packs, and browser viewing.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node worker.cjs",
+    "test": "node test.cjs",
+    "import-save": "node import-save.cjs",
+    "export-save": "node extract-save.cjs",
+    "service": "node service-macos.cjs"
+  },
+  "dependencies": {
+    "classic-level": "3.0.0",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "origin": "https://100bcards.com",
+  "saveKey": "human-archive-pixel-2",
+  "runHours": 24,
+  "cutoffAt": null,
+  "protectedTypes": ["past", "namesake"],
+  "headless": false,
+  "browserExecutable": null,
+  "windowPlacement": "right",
+  "manualIdleMs": 90000,
+  "cycleBudgetMs": 180000,
+  "dataDirectory": "./data"
+}

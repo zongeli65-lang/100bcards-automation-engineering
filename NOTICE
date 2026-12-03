@@ -1,0 +1,5 @@
+This is an unofficial automation and local viewing tool for https://100bcards.com/.
+The game, its source code, character data and artwork belong to their respective
+owners and are not included in this repository or covered by this MIT license.
+The optional statistics adapter references the live game's JavaScript identifiers;
+it does not bundle the game's implementation or datasets.
